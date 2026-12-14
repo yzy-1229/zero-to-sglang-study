@@ -14,4 +14,6 @@ Datawhale x SGLang 大模型推理系统实战课程（[datawhalechina/zero-to-s
 
 | 任务目录 | 对应课程章节 | 状态 | 说明 |
 | :--- | :--- | :--- | :--- |
-| [task1-本地GPU部署sglang](./task1-本地GPU部署sglang/) | Part 0：环境搭建与首个 SGLang 服务 | 已完成 | WSL2 环境检测与调优、RTX 5060 (`sm_120`) + CUDA 13 算子编译排坑、`Qwen/Qwen3-0.6B` 本地部署与推理实测 |
+| [Task 1 · 本地 GPU 部署 SGLang](./task1-本地GPU部署sglang/) | Part 0：环境搭建与首个 SGLang 服务 | 已完成 | RTX 5060 上运行 `Qwen/Qwen3-0.6B`，通过健康检查、curl 和 Python 客户端验证 |
+
+**Task 1 快速查阅**　[启动排错](./task1-本地GPU部署sglang/README.md#debug) · [双终端运行步骤](./task1-本地GPU部署sglang/README.md#run) · [首个响应截图与实测数据](./task1-本地GPU部署sglang/README.md#results) · [Python 调用示例](./task1-本地GPU部署sglang/README.md#python)

@@ -16,5 +16,6 @@ Datawhale x SGLang 大模型推理系统实战课程（[datawhalechina/zero-to-s
 | :--- | :--- | :--- | :--- |
 | [Task 1 · 本地 GPU 部署 SGLang](./task1-本地GPU部署sglang/) | Part 0：环境搭建与首个 SGLang 服务 | 已完成 | RTX 5060 上运行 `Qwen/Qwen3-0.6B`，通过健康检查、curl 和 Python 客户端验证 |
 | [Task 2 · 推理入门](./task2-推理入门/) | Part I 第 2 章 | 已整理笔记 | 从一次本地请求理解 Prefill 与 Decode，用 Roofline 算例判断瓶颈，分析多轮文档问答 |
+| [Task 3 · GPU 入门](./task3-GPU入门/) | Part I 第 3 章 | 已完成三道题 | 用同一条请求串起推理三阶段、CPU 与 GPU 的分工，以及权重复用对性能瓶颈的影响 |
 
 **Task 1 快速查阅**　[启动排错](./task1-本地GPU部署sglang/README.md#debug) · [双终端运行步骤](./task1-本地GPU部署sglang/README.md#run) · [首个响应截图与实测数据](./task1-本地GPU部署sglang/README.md#results) · [Python 调用示例](./task1-本地GPU部署sglang/README.md#python)
